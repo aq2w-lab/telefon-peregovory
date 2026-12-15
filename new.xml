@@ -1,0 +1,11 @@
+<phonebase>
+  <city code="1" name="Москва" day_rate="5.0" night_rate="2.0"/>
+  <city code="2" name="Санкт-Петербург" day_rate="4.5" night_rate="1.5"/>
+
+  <subscriber code="1" name="8-800-111-22-33" inn="7701234567" address="ул. Ленина 1" bank_account="Счет-001"/>
+  <subscriber code="2" name="8-800-444-55-66" inn="7809876543" address="Невский пр. 10" bank_account="Счет-002"/>
+
+  <call code="1" subscriber="1" city="1" minutes="10" time_of_day="день" date="2023-10-01"/>
+  <call code="2" subscriber="1" city="2" minutes="15" time_of_day="ночь" date="2023-10-02"/>
+  <call code="3" subscriber="2" city="1" minutes="5" time_of_day="день" date="2023-10-03"/>
+</phonebase>
